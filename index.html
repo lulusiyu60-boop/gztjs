@@ -45,6 +45,7 @@ nav {
   display: flex; justify-content: space-between; align-items: center;
   padding: 20px 40px; border-bottom: 1px solid var(--line);
 }
+nav .logo { margin: 0; font-size: 18px; letter-spacing: 1px; text-align: right; }
 .nav-links { display: flex; gap: 24px; font-size: 13px; color: var(--muted); }
 .nav-links a { color: inherit; text-decoration: none; cursor: pointer; }
 .nav-links a:hover { color: var(--text); }
@@ -74,12 +75,11 @@ h1 { font-size: 52px; font-weight: 400; line-height: 1.15; margin-bottom: 16px; 
 <!-- 主站（登录后显示） -->
 <div id="mainSite">
   <nav>
-    <div class="logo">HUDAS</div>
     <div class="nav-links">
       <a onclick="showPage('home')">探索</a>
       <a onclick="showPage('hub')">体验</a>
-      
     </div>
+    <div class="logo">广州教室</div>
   </nav>
 
   <div id="home">
